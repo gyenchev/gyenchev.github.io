@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<addons><addon id="plugin.video.a1xploretv" name="A1 Xplore TV PVR" version="0.1.0" provider-name="xploretv-kodi">
+  <requires>
+    <import addon="xbmc.python" version="3.0.0" />
+    <import addon="script.module.requests" />
+    <import addon="inputstream.adaptive" version="20.0.0" />
+    <import addon="script.module.inputstreamhelper" version="0.4.0" />
+  </requires>
+  <extension point="xbmc.python.pluginsource" library="default.py">
+    <provides>video</provides>
+  </extension>
+  <extension point="xbmc.service" library="service.py" />
+  <extension point="xbmc.addon.metadata">
+    <summary lang="en_gb">A1 Xplore TV for Kodi PVR</summary>
+    <summary lang="bg_bg">A1 Xplore TV за Kodi PVR</summary>
+    <description lang="en_gb">Generates an M3U playlist and XMLTV guide for PVR IPTV Simple Client, with live and catch-up playback through Kodi's inputstream.adaptive.</description>
+    <description lang="bg_bg">Генерира M3U плейлист и XMLTV програма за PVR IPTV Simple Client, с живо и архивно възпроизвеждане през inputstream.adaptive.</description>
+    <disclaimer lang="en_gb">Unofficial. This is not an official A1 add-on. All content rights remain with A1 Bulgaria.</disclaimer>
+    <disclaimer lang="bg_bg">Неофициално. Това не е официална приставка на A1. Всички права върху съдържанието остават на A1 България.</disclaimer>
+    <source>https://github.com/gyenchev/xploretv-pvr</source>
+    <license>GPL-3.0-or-later</license>
+    <platform>all</platform>
+    <assets>
+      <icon>resources/icon.png</icon>
+      <fanart>resources/fanart.jpg</fanart>
+    </assets>
+  </extension>
+</addon><addon id="repository.a1xploretv" name="A1 Xplore TV Repository" version="1.0.0" provider-name="xploretv-kodi">
+  <requires>
+    <import addon="xbmc.addon" version="12.0.0" />
+  </requires>
+  <extension point="xbmc.addon.repository" name="A1 Xplore TV Repository">
+    <dir>
+      <info compressed="false">https://gyenchev.github.io/repo/addons.xml</info>
+      <checksum>https://gyenchev.github.io/repo/addons.xml.md5</checksum>
+      <datadir zip="true">https://gyenchev.github.io/repo/</datadir>
+    </dir>
+  </extension>
+  <extension point="xbmc.addon.metadata">
+    <summary lang="en_gb">A1 Xplore TV PVR add-on repository</summary>
+    <summary lang="bg_bg">Хранилище за A1 Xplore TV PVR приставката</summary>
+    <description lang="en_gb">Installs and updates the unofficial A1 Xplore TV PVR add-on.</description>
+    <description lang="bg_bg">Инсталира и обновява неофициалната A1 Xplore TV PVR приставка.</description>
+    <disclaimer lang="en_gb">Unofficial. This repository is not affiliated with A1 Bulgaria.</disclaimer>
+    <disclaimer lang="bg_bg">Неофициално. Това хранилище не е свързано с A1 България.</disclaimer>
+    <platform>all</platform>
+    <license>GPL-3.0-or-later</license>
+    <source>https://github.com/gyenchev/xploretv-pvr</source>
+    <assets>
+      <icon>icon.png</icon>
+    </assets>
+  </extension>
+</addon></addons>
